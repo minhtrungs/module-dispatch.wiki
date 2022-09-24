@@ -1,0 +1,4 @@
+- Fix một số lỗi UI trang add document
+- Fix lỗi Undefined khi hiển thị danh sách document (admin và ngoài site)
+- Fix lỗi hiển thị tên loại công văn (trang loại công văn) ở ngoài site
+- Điều chỉnh cấu trúc form
